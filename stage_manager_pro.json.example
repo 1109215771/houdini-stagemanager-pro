@@ -1,0 +1,8 @@
+{
+  "hpath": "C:/path/to/houdini-stagemanager-pro",
+  "env": [
+    {
+      "STAGE_MANAGER_PRO_ROOT": "C:/path/to/houdini-stagemanager-pro"
+    }
+  ]
+}
